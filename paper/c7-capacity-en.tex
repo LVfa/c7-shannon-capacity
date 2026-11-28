@@ -1,0 +1,95 @@
+% SPDX-License-Identifier: CC-BY-4.0
+\documentclass[11pt]{article}
+\input{common}
+\setmainfont{Latin Modern Roman}
+\hypersetup{pdftitle={A 700-coordinate lower bound for the Shannon capacity of the seven-cycle},
+  pdflang={en}}
+\begin{document}
+\authorsline{A 700-coordinate lower bound for the\\ Shannon capacity of the seven-cycle}{Preprint \quad 28 November 2026}
+\begin{abstract}
+We specify a zero-error code in the 700th strong power of $C_7$ whose 700th-root bound exceeds
+$3.258840740007$. Its 22\,001 rectangles use different realizations of a recursive code on the same coordinate blocks. We certify the choices by checking which actual sets separate across realizations. Seven common prefix blocks account for 241\,631\,680 rectangle pairs. The remaining 379\,320 pairs reduce to 923 comparisons of triples. The supplement contains the construction and two exact outer verifiers. At the same length its cardinality exceeds both Inan's deposited integer and the subsequent coordinated-edits certificate.
+\end{abstract}
+\section{Statement and comparisons}
+Write $\delta(a,b)=\min\{(a-b)\bmod 7,(b-a)\bmod 7\}$ for $a,b\in\mathbb Z/7\mathbb Z$. Two words are distinguishable when some coordinate has $\delta\geq 2$. A set of mutually distinguishable words is an independent set of $\pow n$. Write $\alpha$ for the independence number and $\Theta(\C)=\sup_{n\geq1}\alpha(\pow n)^{1/n}$.
+
+\noindent\textbf{Theorem 1.} The integer $M$ printed in Section~5 is the size of an independent set of $\pow{700}$. In particular,
+\[
+\claimline
+\]
+The Polak--Schrijver code has 367 words in length five~\cite{ps}. Itty, Rosin, Carstensen and Reichman gave a 134\,753-word code in length ten~\cite{itty}. The present construction uses Gao's recursive gadgets~\cite{gao}, the enhanced base gadget and substitution rules of Buys, Polak and Zuiddam (BPZ)~\cite{bpz}, and Tandon's heterogeneous product~\cite{tandon}. Tang used related product patterns in length 680~\cite{tang}.
+
+Inan's length-700 certificate~\cite{inan} gives $3.258840587664197635\ldots$. A later public preprint~\cite{edits} edits occurrences in side codebooks and gives $3.258840600867091819\ldots$. We use Inan's side-code data and choose different subtrees inside a BPZ terminal construction. Direct comparison of the three 360-digit integers gives rate gains of about $1.52343\times10^{-7}$ and $1.39140\times10^{-7}$, respectively. These comparisons identify two particular constructions. The exact capacity remains open. Lovász's upper bound $7\cos(\pi/7)/(1+\cos(\pi/7))\simeq3.3176672$ still applies~\cite{lovasz}. This construction supplies no 368-word witness in length five.
+
+\newpage
+\section{Seven families on physical coordinates}
+For sets $U,V$ in a common power write $U\perp V$ if every $u\in U$ is distinguishable from every $v\in V$. A closed confusability neighborhood includes the point itself. A base gadget consists of a main code $I$, eight private pairs $(r_i,s_i)$, complementary independent transversals $H,V$ of the pairs, and an auxiliary independent set $X$. Each $s_i$ is confusable with exactly $r_i$ in $I$. No point of $X$ is confusable with both transversals.
+
+Put $O=\{r_i\}$, $B=I\setminus O$, $D=X\cap N[H]$, $A=X\cap N[V]$ and $N=X\setminus(D\cup A)$, where $N[\,\cdot\,]$ denotes the closed neighborhood. In the order $B,N,A,D,O,H,V$ the five-coordinate sizes are $\basevector$. All seven sets are independent. The required unordered separation pairs are
+\[
+\portrel .
+\]
+The supplement derives these facts from the physical five-tuples transcribed from BPZ's Lean data. An integer $z$ represents the word with $i$th coordinate $\lfloor z/7^i\rfloor\bmod7$, $0\leq i<5$.
+
+\paragraph{Product instructions.} The certificate stores 264 instructions in dependency order. A leaf supplies the base gadget. A flip interchanges $H,V$ and $A,D$. An ordinary product uses Gao's ordered pair of operands. A heterogeneous product keeps the main code, private pairs and ordered transversals of that ordinary product. It takes an auxiliary source $S$ with the left operand's transversals, and two independent left side codes $J_h,J_v$. A product frame records its two complete ordered operand expressions. Its final auxiliary choice may vary. A flip reverses the orientation, and two consecutive flips restore it. These frame equalities certify agreement of the main code, private pairs and ordered transversals. In particular the source auxiliary avoids simultaneous confusability with the two transversals, as required by Tandon's Theorem~1~\cite{tandon}.
+
+For a left side code, \emph{near} is its intersection with the closed neighborhood of the left neutral family $N_L$. The complement inside that side code is \emph{far}. The following table gives the actual left factors over the three right auxiliary classes. Each entry is multiplied by its column's right factor.
+\fiberstable{Output}{Over}{Over}{Over}
+This table and the ordinary product give all seven cardinalities by disjoint sums of products. The right classes $N_R,D_R,A_R$ are mutually separated. Over one right class the indicated nonempty pieces form subsets of an independent left code. The admissible ternary rule S3b acts on three such seven-family tuples. Its explicit list of label triples is checked for separation inside every output and across each required pair of outputs. The product theorem and this finite rule check justify induction over the entire instruction list.
+
+\newpage
+\section{Side codes and physical witnesses}
+Inan's published side codebooks have block arities $k=3,\ldots,9$. We retain the eight-block list. In the other six lists selected occurrences of $N$ use a second physical set
+\[
+ Z=(N\setminus\{4092,15643\})\cup\{6494,15685\}.
+\]
+The same 322-point set appears in the coordinated-edits witness~\cite{edits}. The number of such substitutions for $k=3,\ldots,9$ is, in order, $5,6,23,67,186,0,1935$. Of the 2\,222 occurrences, 1\,791 also use $Z$ at the same position in~\cite{edits}. Projecting $Z$ to $N$ recovers Inan's lists. Each basic factor is placed by the isometry
+$\sigma(a,b,c,d,e)=(a,2-c,e,b,2-d)$ modulo seven. The checker derives the separations involving $Z$ directly from coordinates and verifies every resulting codebook.
+
+A flat side code is used against a left operand built solely by ordinary products and flips. Its neutral class consists of the auxiliary words with an even number of nonneutral five-block factors. This follows from the ordinary neutral rule, which selects two neutral or two nonneutral factors, and induction on the product tree. For each signed-permutation image of a base point the checker records whether it can meet the neutral and nonneutral base classes. Multiplication of these possible parities determines whether a side word can meet an even parity. Summing this test over the disjoint rectangles gives the side size $j$ and the far count $q$. At arity two the side code is explicit. Apply $(a,b,c,d,e)\mapsto(2-b,d,a,2-c,e)$ on both blocks of the ordinary length-ten main code and apply Inan's 272 exchanges. The checker verifies the removals, all insertions and their neighborhoods, obtaining $(j,q)=(134753,27512)$.
+
+\paragraph{Separation between realizations.} A physical block type consists of both a complete realization and a selected label. The certificate uses 87 block types. A label pair from Section~2 supplies a witness in any of the following verified circumstances.
+\begin{enumerate}
+\item The realizations are identical, including all inputs to S3b when it occurs.
+\item The gadgets share a frame and one label lies in $\{B,O,H,V\}$. The corresponding set is identical in both gadgets, so the within-realization separation applies.
+\item For two auxiliary labels, the gadgets have the same ordered product operands. Compare every pair of pieces from the table in Section~2. Different right classes separate there. On a shared right $N$ class compare the actual source families recursively. On a shared right $D$ or $A$ class verify that the two left pieces are opposite parts of the same physical side code. Such disjoint subsets of an independent set separate. Simultaneous flips transport this proof to the operands.
+\end{enumerate}
+All predicates above are sufficient. A certificate may leave some physical separations unrecognized. Coverage of every rectangle pair is checked explicitly in the next step.
+
+\newpage
+\section{A partition of all rectangle pairs}
+Start with the 49 label words of BPZ's terminal code K4a on four 175-coordinate blocks. Three positions are opened according to S3b. The remaining 175-coordinate block uses S3b internally. Select the physical realizations recorded for each occurrence. The resulting ten block lengths, in order, are
+\[
+\widthline .
+\]
+The downloadable certificate specifies the final selection directly. Its 2\,401 parent entries each name a product $F_i$ of seven factors and a template $s_i$ for the last three. The 11 templates are lists drawn from 72 physical triples. Writing $T_s$ for the union of the triple rectangles in template $s$, the code is
+\[
+\mathcal C=\bigcup_i F_i\times T_{s_i},\qquad
+ M=\sum_s |T_s|\sum_{i:s_i=s}|F_i| .
+\]
+The second equality follows once separation has been proved. A single rectangle is independent because any two distinct points differ in an independent factor. The formula also guides the choice of trees. At one parent, changing to a compatible template $t$ changes the total by exactly $|F_i|(|T_t|-|T_{s_i}|)$. Only neighbors without a prefix separator can constrain this change.
+
+\paragraph{Proof of Theorem 1.}
+For each parent $i$, put its earlier parents in bitsets, indexed by prefix position and block type. The union of those sets with a known separator gives all earlier parents settled by a prefix witness. Each such unordered parent pair $(i,j)$ contributes $|s_i||s_j|$ child pairs, where $|s|$ here counts triples. Multiple possible witnesses contribute once. For the remaining 4\,571 distinct-parent pairs, group by the unordered pair of template indices and verify the Cartesian product of their triples. For a single parent check all unordered pairs of distinct triples within its template. Each of these checks uses aligned physical block types. There are 16 cross-template classes and 11 within-template classes, giving 923 distinct exceptional triple comparisons. Counting child pairs with multiplicity yields
+\ledger{Different parents, prefix witness}{Same parent, tail witness}{Different parents, tail witness}
+The three cases exhaust the lower triangle. Separation implies disjointness, so the displayed volume formula counts the union exactly. The independent expanded-row replay sums the volumes of all 22\,001 individual rectangles and reproduces the same $M$. With $q$ equal to the decimal in Theorem~1 multiplied by $10^{30}$, both verifiers establish
+\[
+ q^{700}<10^{21000}M<(q+1)^{700}.
+\]
+Finally $\alpha(\pow{700})\geq M$ and the definition of $\Theta$ gives the asserted rate. Taking Cartesian powers gives at least $M^k$ words in length $700k$ for every positive integer $k$. \hfill$\mdlgwhtsquare$
+
+\newpage
+\section{Exact size and reproducibility}
+The six lines below, read consecutively in base ten, give $M$.
+\fullM
+From the supplement root, run the following in Python 3.10 or later. Both commands use only the standard library and require no network access.
+\begin{verbatim}
+python3 -I -B scripts/verify.py
+python3 -I -B scripts/crosscheck.py
+\end{verbatim}
+Both paths rebuild the base and side codes with the same finite-input module. The second path independently implements the outer product arithmetic and the physical witness rules, expands the rows, and checks all earlier rows using bitsets. In order of witness type it counts 239\,887\,123 identical-realization pairs, 1\,839\,622 common-frame pairs, and 284\,255 recursive-fibre pairs. The BPZ Lean formalization concerns the public ingredients~\cite{bpz}. The 700-dimensional statement here is a mathematical construction with executable integer verification.
+
+{\small © 2026 LVfa. This preprint is licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+
+\input{references}
+\end{document}

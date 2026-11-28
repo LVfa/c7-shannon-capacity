@@ -1,0 +1,49 @@
+% SPDX-License-Identifier: CC-BY-4.0
+\usepackage[a4paper,left=26mm,right=26mm,top=22mm,bottom=24mm,footskip=11mm]{geometry}
+\usepackage{fontspec,amsmath,unicode-math,booktabs,tabularx,array,xcolor,hyperref}
+\setmathfont{Latin Modern Math}
+\setmonofont{Latin Modern Mono}
+\definecolor{ink}{HTML}{184957}
+\hypersetup{colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,pdfauthor={LVfa},
+  pdfsubject={Zero-error information theory and explicit independent sets},
+  pdfkeywords={Shannon capacity, seven-cycle, strong graph product, certificate}}
+\setlength{\parindent}{1.22em}
+\setlength{\parskip}{0.28em plus 0.05em}
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.13}
+\emergencystretch=1em
+\raggedbottom
+\newcommand{\C}{C_7}
+\newcommand{\pow}[1]{\C^{\boxtimes #1}}
+\newcommand{\cutpoint}{3.258840740007218172580904627979}
+\newcommand{\claimline}{\Theta(\C)\ \geq\ M^{1/700}\ >\ \cutpoint .}
+\newcommand{\widthline}{(40,80,55,\;40,80,55,\;175,\;40,80,55)}
+\newcommand{\portrel}{BO,\ BH,\ BV,\ NA,\ ND,\ NO,\ NH,\ NV,\ AD,\ AH,\ DV}
+\newcommand{\basevector}{(359,322,19,26,8,8,8)}
+\newcommand{\authorsline}[2]{\begin{center}{\LARGE\bfseries #1\par}\vspace{0.45em}{\large LVfa\par}\vspace{0.25em}{\small #2\par}\end{center}}
+\newcommand{\ledger}[3]{
+\begin{center}
+\begin{tabular}{@{}lr@{}}\toprule
+#1 & 241\,631\,680\\
+#2 & 131\,908\\
+#3 & 247\,412\\\midrule
+$\binom{22\,001}{2}$ & \textbf{242\,011\,000}\\\bottomrule
+\end{tabular}
+\end{center}}
+\newcommand{\fullM}{\begin{center}\small\ttfamily\begin{tabular}{@{}l@{}}
+139378525928406168004784395332304259694438466392961256063273\\
+883576658394231055098315297790435505471832192329614085277745\\
+467826589081816247669845670125913734503590240006707516721749\\
+614285423336433246532074595820776330470751344530644688480938\\
+630141062323446353003200241929602920312300523032955833438800\\
+970207390919420695449540530748023764927638346662270944410689
+\end{tabular}\end{center}}
+\newcommand{\fiberstable}[4]{\begin{center}
+\begin{tabular}{@{}lccc@{}}\toprule
+#1 & #2 $N_R$ & #3 $D_R$ & #4 $A_R$\\\midrule
+$N'$ & $N_S$ & $J_h^{\rm far}$ & $J_v^{\rm far}$\\
+$A'$ & $A_S$ & $J_h^{\rm near}$ & $\varnothing$\\
+$D'$ & $D_S$ & $\varnothing$ & $J_v^{\rm near}$\\\bottomrule
+\end{tabular}\end{center}}
+\newcommand{\Q}{q}
+\newcommand{\qproof}{q^{700}<10^{21000}M<(q+1)^{700},\qquad q=3258840740007218172580904627979.}

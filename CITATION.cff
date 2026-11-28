@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the preprint and the original sources identified in the companion documentation."
+title: "A 700-coordinate lower bound for the Shannon capacity of the seven-cycle"
+authors:
+  - name: LVfa
+type: dataset
+version: "1.0"
+preferred-citation:
+  type: unpublished
+  title: "A 700-coordinate lower bound for the Shannon capacity of the seven-cycle"
+  authors:
+    - name: LVfa
+  year: 2026
+  notes: "Preprint with companion code and certificates. English and Chinese editions."
