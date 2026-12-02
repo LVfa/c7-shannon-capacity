@@ -1,6 +1,6 @@
 # 七环零错误香农容量的一个 700 维下界
 
-**LVfa · 2026 年 11 月 28 日** · [中文预印本](paper/c7-capacity-zh.pdf) · [English preprint](paper/c7-capacity-en.pdf) · [English README](README.md)
+**LVfa · 2026 年 11 月 28 日** · [中文预印本](paper/c7-capacity-zh.pdf) · [English preprint](paper/c7-capacity-en.pdf) · [English README](README.md) · [Lean 核验](lean/README.md)
 
 700 维七环强积中存在一个基数为 $M$ 的独立集，因此
 
@@ -10,7 +10,19 @@ $$
 
 构造有 22,001 个非空直积矩形。360 位精确整数及两份同维公开对照整数均载于 [claim.json](data/claim.json)。小数下端向下截断至 30 位。本文未得到五维 368 词见证。Lovász 上界约为 3.3176672074，精确容量仍开放。
 
-## 离线复跑
+## Lean 4 核验
+
+Lean 4.32.2 从公开坐标和矩形证书证明了无前提定理 `C7.publishedCode700 : C7.CodeAt 700 C7.M`。不同索引对应的词至少有一个实际坐标可区分。`C7.sevenCycleSupremum` 将该码接到 mathlib 的标准七环和所有正次强积幂的容量上确界。核验还覆盖本构造速率的 30 位向下截断和相对于 Coordinated Edits 完整整数的严格改进。[复跑说明](lean/README.md) · [定理签名](lean/THEOREMS.md) · [公理审计](lean/evidence/theorem-audit.txt)
+
+在仓库根目录运行以下命令。有限码核验只需 Python 3.10+ 和固定的 Lean 工具链，可离线完成。
+
+```sh
+cd lean
+python3 -I -B tools/check_sources.py
+python3 -I -B replay.py --core --build-dir ../../c7-core-build
+```
+
+## Python 离线复跑
 
 在本目录运行以下命令。数学检查只用 Python 3.10 或更新版的标准库。
 
@@ -31,7 +43,7 @@ python3 -I -B scripts/crosscheck.py
 
 ## 来源、差异和复核范围
 
-Polak–Schrijver 给出五维主码，Itty 等给出十维构造。本文继承 Gao 的递归构件、BPZ 的增强基底与 S3b、K4a 规则，以及 Tandon 的异质乘积。Inan 提供 272 次交换及各宽度的侧码表。本文给出展开终端矩形上的物理子树选择及完整兼容性证书。BPZ 的 Lean 形式化覆盖其公开基础构件。本文的 700 维证明使用文中的乘积论证和附件中的整数程序。[基础数据说明](FOUNDATION.md) · [论文引文](paper/references.tex)
+Polak–Schrijver 给出五维主码，Itty 等给出十维构造。本文继承 Gao 的递归构件、BPZ 的增强基底与 S3b、K4a 规则，以及 Tandon 的异质乘积。Inan 提供 272 次交换及各宽度的侧码表。本文给出展开终端矩形上的物理子树选择及完整兼容性证书。BPZ 的 Lean 形式化覆盖其公开基础构件。本仓库也提供完整 700 维构造与容量下界的 Lean 证明。[基础数据说明](FOUNDATION.md) · [论文引文](paper/references.tex)
 
 | 同为 700 维的构造 | 700 次根向下截断 18 位 |
 | --- | ---: |

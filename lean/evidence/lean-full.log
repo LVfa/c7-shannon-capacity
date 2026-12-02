@@ -1,0 +1,264 @@
+Lean (version 4.32.2, x86_64-unknown-linux-gnu, commit f3b06c705e6c85f5314019d5d3baab0fec5b580c, Release)
+SideCore: 0.81s
+SideCore.lean:41:74: warning: Variable name `a` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SideCore.lean:41:76: warning: Variable name `b` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+SideCore.lean:84:2: warning: Try `simp at hb` instead of `simpa using hb`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+GeoSeedData: 1.64s
+GeoSeed: 35.94s
+ParityBase: 0.83s
+ParityBase.lean:38:11: warning: Local variable 'a' resembles constructor 'C7Parity.Tag.a' - write '.a' (with a dot) or 'C7Parity.Tag.a' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+ParityBase.lean:39:13: warning: Local variable 'a' resembles constructor 'C7Parity.Tag.a' - write '.a' (with a dot) or 'C7Parity.Tag.a' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+ParityBase.lean:40:15: warning: Local variable 'a' resembles constructor 'C7Parity.Tag.a' - write '.a' (with a dot) or 'C7Parity.Tag.a' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+ParityBase.lean:76:7: warning: Local variable 'a' resembles constructor 'C7Parity.Tag.a' - write '.a' (with a dot) or 'C7Parity.Tag.a' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+ParityBase.lean:81:14: warning: Local variable 'a' resembles constructor 'C7Parity.Tag.a' - write '.a' (with a dot) or 'C7Parity.Tag.a' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+ParityBase.lean:89:23: warning: Local variable 'a' resembles constructor 'C7Parity.Tag.a' - write '.a' (with a dot) or 'C7Parity.Tag.a' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+ParityBase.lean:97:14: warning: Local variable 'a' resembles constructor 'C7Parity.Tag.a' - write '.a' (with a dot) or 'C7Parity.Tag.a' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+ParityBase.lean:100:14: warning: Local variable 'a' resembles constructor 'C7Parity.Tag.a' - write '.a' (with a dot) or 'C7Parity.Tag.a' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+ParityBase.lean:127:12: warning: Local variable 'a' resembles constructor 'C7Parity.Tag.a' - write '.a' (with a dot) or 'C7Parity.Tag.a' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+ParityBase.lean:138:12: warning: Local variable 'a' resembles constructor 'C7Parity.Tag.a' - write '.a' (with a dot) or 'C7Parity.Tag.a' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+'C7Parity.ordinary_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7Parity.meets_neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ParityCount: 0.88s
+'C7Parity.mask_hits_neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7Parity.all_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+CapacityCore: 0.47s
+PhysicalProduct: 0.87s
+'C7Rec.build_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7Rec.build_shared' depends on axioms: [propext, Quot.sound]
+'C7Rec.build_cross_aux' depends on axioms: [propext, Quot.sound]
+ParityPhysical: 0.97s
+'C7Parity.avoid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7Parity.phys_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7Parity.phys_part_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7Parity.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhysicalAssembly: 0.64s
+'C7.Assembly.rectanglesToCode' depends on axioms: [propext, Quot.sound]
+DAGTypes: 0.78s
+DAGData: 2.74s
+OrdinaryPhysical: 0.85s
+'C7Rec.ordinary_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7Rec.triGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+PhysicalCount: 0.71s
+'C7Rec.build_card' depends on axioms: [propext, Quot.sound]
+'C7Rec.tri_card' depends on axioms: [propext, Quot.sound]
+ParitySideCount: 0.47s
+'C7Parity.bookPartCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+GeoPhysical: 0.50s
+'C7Geo.row_from_source' depends on axioms: [propext]
+'C7Geo.independent' depends on axioms: [propext, Quot.sound]
+'C7Geo.cross' depends on axioms: [propext, Quot.sound]
+'C7Geo.colMask_correct' depends on axioms: [propext]
+'C7Geo.imageT_apart' depends on axioms: [propext, Quot.sound]
+'C7Geo.imageStar_apart' depends on axioms: [propext, Quot.sound]
+'C7Geo.hist_correct' depends on axioms: [propext]
+'C7Geo.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7Geo.seed_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7Geo.mask_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7Geo.mask_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+OrdinaryView: 0.80s
+'C7Parity.view_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7Parity.view_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+DAGCheck: 0.79s
+Realization: 0.52s
+ConcreteNodes: 11.70s
+CardInputs: 0.47s
+Side3: 0.89s
+Side4: 0.73s
+Side5: 1.21s
+Side6: 2.78s
+Side7: 8.57s
+Side8: 29.73s
+Side9Col0: 0.55s
+Side9Col1: 0.53s
+Side9Col2: 0.53s
+Side9Col3: 0.92s
+Side9Col4: 0.56s
+Side9Col5: 0.55s
+Side9Col6: 0.84s
+Side9Col7: 0.51s
+Side9Col8: 0.51s
+Side9Columns: 0.47s
+Side9Leaf00: 3.73s
+Side9Leaf01: 4.15s
+Side9Leaf02: 3.87s
+Side9Leaf03: 3.92s
+Side9Leaf04: 4.02s
+Side9Leaf05: 3.58s
+Side9Leaf06: 3.96s
+Side9Leaf07: 3.73s
+Side9Leaf08: 3.81s
+Side9Leaf09: 4.27s
+Side9Leaf10: 4.35s
+Side9Leaf11: 3.66s
+Side9Leaf12: 3.85s
+Side9Leaf13: 5.08s
+Side9Leaf14: 6.92s
+Side9Leaf15: 8.31s
+Side9Leaf16: 5.91s
+Side9Leaf17: 5.75s
+Side9Leaf18: 22.63s
+Side9Leaf19: 5.24s
+Side9Leaf20: 4.52s
+Side9Leaf21: 4.76s
+Side9Leaf22: 4.31s
+Side9Leaf23: 4.56s
+Side9Leaf24: 2.59s
+Side9: 3.74s
+FlatInputs: 0.59s
+'C7Parity.operand35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7Parity.operand61' depends on axioms: [propext, Classical.choice, Quot.sound]
+TenCore: 0.61s
+TenCore.lean:64:13: warning: This simp argument is unused:
+  Ne.symm hne
+
+Hint: Omit it from the simp argument list.
+  simp [hne,̵ ̵N̵e̵.̵s̵y̵m̵m̵ ̵h̵n̵e̵] at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TenCore.lean:130:26: warning: Try `simp at h` instead of `simpa using h`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+TenCore.lean:130:26: warning: Try `simp at h` instead of `simpa using h`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+GeoTenBase: 0.46s
+'C7Geo.pairPart_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+TenResult: 85.60s
+GeoTen: 0.48s
+'C7Geo.tenSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7Geo.ten_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7Geo.ten_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+ConcreteParity: 0.46s
+'C7Parity.sideCount2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7Parity.sideCount35' depends on axioms: [propext, Classical.choice, Quot.sound]
+ActualInputs: 0.42s
+'C7Rec.actualInputCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Arithmetic: 0.74s
+NodeCard00: 1.04s
+NodeCard01: 1.37s
+NodeCard02: 1.30s
+NodeCard03: 1.54s
+NodeCard04: 1.85s
+NodeCard05: 1.79s
+NodeCard06: 1.79s
+NodeCard07: 1.79s
+NodeCard08: 2.30s
+NodeCard09: 1.44s
+TokenCount: 3.63s
+'C7Rec.token_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ConcreteWitnesses: 2.30s
+ConcreteEdges: 375.07s
+'C7Rec.token_meaning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7Rec.all_token_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+DAGLocal: 30.93s
+time: 12ms
+time: 1ms
+time: 0ms
+time: 0ms
+time: 0ms
+time: 0ms
+time: 3ms
+time: 1ms
+time: 1ms
+time: 2ms
+time: 1ms
+DAGChunksBase: 0.51s
+DAGChunksBase.lean:10:39: warning: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [allRows, ih, Bool.and_assoc, N̵a̵t̵.̵a̵d̵d̵_̵a̵s̵s̵o̵c̵,̵ ̵Nat.add_comm, Nat.add_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+DAGChunksBase.lean:22:2: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+DAGChunks0: 12.56s
+DAGChunks1: 13.90s
+DAGChunks2: 14.23s
+DAGChunks3: 12.50s
+DAGChunks4: 9.38s
+DAGFacts: 0.78s
+'C7DAG.all_parents_checked' depends on axioms: [propext]
+'C7DAG.total_volume' depends on axioms: [propext]
+'C7DAG.all_token_edges_checked' depends on axioms: [propext]
+DAGCoverage: 0.52s
+DAGCertified: 0.66s
+'C7DAG.rectanglesSeparated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7DAG.rectangle_tokens_recursive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7DAG.rectangle_slots' depends on axioms: [propext, Quot.sound]
+'C7DAG.children_nodup' depends on axioms: [propext, Quot.sound]
+DAGMassBridge: 0.57s
+'C7DAG.publicRows_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7DAG.publicRows_mass' depends on axioms: [propext, Quot.sound]
+'C7DAG.publicRows_length' depends on axioms: [propext, Quot.sound]
+AssembleActual: 0.51s
+'C7Rec.certificateCodeFromInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+TenEditData: 15.90s
+TenEditChecks: 35.88s
+TenOrigin: 1.30s
+CertificateCore: 0.45s
+'C7.publishedCode700' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7.actualEncoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7Ten.exact_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7.floor30Bracket' does not depend on any axioms
+'C7.sameLengthOrdering' does not depend on any axioms
+Capacity: 2.57s
+GraphCapacity: 1.92s
+Certificate: 2.03s
+'C7.sevenCycleSupremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7.publishedIndependentSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7.publishedRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7.publishedLowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7.publishedBeatsEdits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7.publishedBeatsEditsTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7.scaledRoot_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7.shannonCapacity_eq_graph_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+FinalAudit: 1.81s
+C7.actualEncoder : ∃ e, Function.Injective e ∧ ∀ (i j : Fin C7.M), i ≠ j → ∃ c, C7.Far (e i c) (e j c)
+C7.publishedIndependentSet : ∃ s, (C7.strongPower 700).IsNIndepSet C7.M s
+C7.sevenCycleSupremum :
+  3258840740007218172580904627979 / 10 ^ 30 <
+    ⨆ d, ↑(C7.graphStrongPower (SimpleGraph.cycleGraph 7) (d + 1)).indepNum ^ (↑(d + 1))⁻¹
+C7.rootRate_30_places :
+  ↑C7.floor30Numerator / 10 ^ 30 < C7.rootRate 700 C7.M ∧ C7.rootRate 700 C7.M < (↑C7.floor30Numerator + 1) / 10 ^ 30
+C7.scaledRoot_floor : ⌊C7.rootRate 700 C7.M * 10 ^ 30⌋₊ = C7.floor30Numerator
+C7.publishedBeatsEdits : C7.rootRate 700 C7.editsM < C7.shannonCapacity
+C7.publishedBeatsEditsTable : 3258840600867091819 / 10 ^ 18 < C7.shannonCapacity
+'C7.publishedCode700' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7.sevenCycleSupremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7.rootRate_beats_edits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7.floor30Bracket' does not depend on any axioms
+'C7.edits18Bracket' does not depend on any axioms
+'C7.sameLengthOrdering' does not depend on any axioms
+PASS: 103 modules from an empty build directory; 893.97s

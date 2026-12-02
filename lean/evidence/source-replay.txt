@@ -1,0 +1,8 @@
+7 raw inputs and 5 exact comparison/decimal literals match the pinned release.
+f2ea7024449d3ead04400230b39c5fbca54c667844a1a52c4d360a3e3e392db1 side_codes.json.gz
+15 nonempty rectangles; 134753 pairs of 5-words.
+6c51c1bb85045e7afb575f1d570ea9e13ac52211375a646f854b645b3c9be131 exchanges.txt
+All 45 generated Lean modules match the pinned source transcription.
+264 nodes, 49 representations, 87 tokens, 496 oriented edges, 583 recursive proof steps
+All 25 further generated proof/data modules match byte for byte.
+Source correspondence PASS. Mathematical acceptance is checked separately by Lean.

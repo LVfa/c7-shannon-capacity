@@ -1,0 +1,8 @@
+{
+  "checked_utc_date": "2026-12-02",
+  "baseline": {"repository": "https://github.com/LVfa/c7-shannon-capacity", "queried_ref": "refs/heads/main", "revision": "49bbfc1cb79f2ab570b1b6644fefd1facd610851"},
+  "lean": {"version": "4.32.2", "revision": "f3b06c705e6c85f5314019d5d3baab0fec5b580c", "platform": "x86_64-unknown-linux-gnu"},
+  "mathlib": {"tag": "v4.32.2", "revision": "905b95818eb32af7874a58b427f50c1711a5e96c"},
+  "coordinated_edits": {"repository": "https://github.com/k4its1t/c7-shannon-capacity-certificates", "revision": "3f675ffc63f3d9f6189dbca61c8e7cc9d8c0002a", "path": "coordinated-edits/witness.json", "sha256": "593531e9ad7cd7ff14c60cb1672e1df1df6e12518ebec95d6b8219d02647dcf8"},
+  "powers_checked_in_claim": {"dimension": 700, "numerator": "3258840740007218172580904627979", "scale": "1000000000000000000000000000000", "comparison_numerator": "3258840600867091819", "comparison_scale": "1000000000000000000"}
+}

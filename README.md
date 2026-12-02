@@ -1,6 +1,6 @@
 # A 700-coordinate lower bound for the Shannon capacity of the seven-cycle
 
-**LVfa · 28 November 2026** · [English preprint](paper/c7-capacity-en.pdf) · [中文预印本](paper/c7-capacity-zh.pdf) · [中文说明](README.zh-CN.md)
+**LVfa · 28 November 2026** · [English preprint](paper/c7-capacity-en.pdf) · [中文预印本](paper/c7-capacity-zh.pdf) · [中文说明](README.zh-CN.md) · [Lean verification](lean/README.en.md)
 
 An explicit independent set of size $M$ in the 700th strong power of $C_7$ gives
 
@@ -10,7 +10,19 @@ $$
 
 The construction uses 22,001 nonempty rectangles on ten aligned coordinate blocks. The exact 360-digit integer and both length-700 comparison integers are in [claim.json](data/claim.json). The 30-place decimal is rounded down. No 368-word code in length five is claimed. The Lovász upper bound is approximately 3.3176672074, and the exact capacity remains open.
 
-## Replay the proof
+## Lean 4 verification
+
+Lean 4.32.2 proves `C7.publishedCode700 : C7.CodeAt 700 C7.M` from the published coordinates and rectangles. Two distinct indices have a separating physical coordinate. The full theorem `C7.sevenCycleSupremum` gives the lower bound above for mathlib’s seven-cycle. The proof also checks the 30-place truncation of the construction’s rate and the strict comparison to the Coordinated Edits integer. [Replay instructions](lean/README.en.md) · [Theorem statements](lean/THEOREMS.md) · [Axiom audit](lean/evidence/theorem-audit.txt)
+
+From the repository root, the finite proof runs offline with Python 3.10+ and the pinned Lean toolchain.
+
+```sh
+cd lean
+python3 -I -B tools/check_sources.py
+python3 -I -B replay.py --core --build-dir ../../c7-core-build
+```
+
+## Replay the Python checks
 
 From this directory, run the following with Python 3.10 or later. The numerical proof uses the standard library and works offline.
 
@@ -28,7 +40,7 @@ The two verifiers share the physical base and side-code checker. It starts with 
 | Unordered pairs certified | 242,011,000 | 242,011,000 |
 | How pairs are counted | 241,631,680 by prefix, 379,320 by tail | 239,887,123 by identical realization, 1,839,622 by shared frame, 284,255 by recursive fibres |
 
-Both programs check the strict integer inequalities for the decimal bracket, and both compare the three cardinalities at length 700. The second implementation obtains the decimal independently by integer bisection. Expected machine-readable results are in [verification.json](results/verification.json). The present 700-dimensional proof is computational. BPZ’s Lean project verifies their earlier ingredients.
+Both programs check the strict integer inequalities for the decimal bracket, and both compare the three cardinalities at length 700. The second implementation obtains the decimal independently by integer bisection. Expected machine-readable results are in [verification.json](results/verification.json). BPZ’s earlier Lean project verifies its published building blocks. This repository also formalizes the full 700-coordinate construction. [Lean proof](lean/src/Certificate.lean)
 
 ## Construction and public comparisons
 

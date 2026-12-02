@@ -1,0 +1,9 @@
+SeedGood exit 0
+SeedMutation exit 1
+SeedMutation.lean:5:68: error: Tactic `decide` proved that the proposition
+  apartB (mutated.getD 0 0) (mutated.getD 2 0) = true
+is false
+SeedMutation.lean:6:63: error: Tactic `decide` proved that the proposition
+  (hits Label.B (mutated.getD 0 0)).testBit 2 = false
+is false
+PASS: authentic pair separated; one-coordinate mutation correctly rejected.

@@ -1,0 +1,31 @@
+C7 700-coordinate certificate: Lean 4 formal verification
+Source: LVfa/c7-shannon-capacity@49bbfc1cb79f2ab570b1b6644fefd1facd610851
+Lean 4.32.2 (f3b06c705e6c85f5314019d5d3baab0fec5b580c); x86_64 Linux
+mathlib v4.32.2 (905b95818eb32af7874a58b427f50c1711a5e96c)
+Complete finite theorem: C7.publishedCode700 : C7.CodeAt 700 C7.M
+Physical words: Fin 700 -> Fin 7. Distinct indices have cyclic distance at least 2 in some coordinate.
+Dimensions / rectangular terms / all distinct rectangle pairs: 700 / 22001 / 242011000
+Generated-source replay: 70 modules matched the SHA-pinned source transcription byte for byte.
+Finite comparisons: ordinary Lean kernel reduction. The compiled project introduces no new axiom or sorry.
+Pure arithmetic statements have empty axiom lists. The graph/capacity proof uses the 3 standard axioms below.
+All 103 project modules were rebuilt from original Lean source. External mathlib used its pinned compiled cache.
+Changed-coordinate negative control: 45 and 137 are distinguished; replacing 45 by 94 makes both Lean separation assertions fail.
+
+Output from FinalAudit.lean
+C7.actualEncoder : ∃ e, Function.Injective e ∧ ∀ (i j : Fin C7.M), i ≠ j → ∃ c, C7.Far (e i c) (e j c)
+C7.publishedIndependentSet : ∃ s, (C7.strongPower 700).IsNIndepSet C7.M s
+C7.sevenCycleSupremum :
+  3258840740007218172580904627979 / 10 ^ 30 <
+    ⨆ d, ↑(C7.graphStrongPower (SimpleGraph.cycleGraph 7) (d + 1)).indepNum ^ (↑(d + 1))⁻¹
+C7.rootRate_30_places :
+  ↑C7.floor30Numerator / 10 ^ 30 < C7.rootRate 700 C7.M ∧ C7.rootRate 700 C7.M < (↑C7.floor30Numerator + 1) / 10 ^ 30
+C7.scaledRoot_floor : ⌊C7.rootRate 700 C7.M * 10 ^ 30⌋₊ = C7.floor30Numerator
+C7.publishedBeatsEdits : C7.rootRate 700 C7.editsM < C7.shannonCapacity
+C7.publishedBeatsEditsTable : 3258840600867091819 / 10 ^ 18 < C7.shannonCapacity
+'C7.publishedCode700' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7.sevenCycleSupremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7.rootRate_beats_edits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C7.floor30Bracket' does not depend on any axioms
+'C7.edits18Bracket' does not depend on any axioms
+'C7.sameLengthOrdering' does not depend on any axioms
+PASS: 103 modules from an empty build directory; 893.97s

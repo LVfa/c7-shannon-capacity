@@ -2,6 +2,8 @@
 
 Copyright © 2026 LVfa for the original contributions. The author name for citation is **LVfa**.
 
+The Lean proof code, transcribed data and original attributions are covered in [the Lean supplement’s license table](lean/LICENSE.md).
+
 | Files | Terms |
 | --- | --- |
 | `paper/*.tex`, both preprint PDFs, the READMEs, `FOUNDATION.md` and original descriptive material | The text by LVfa is licensed under Creative Commons Attribution 4.0 International. [Legal code](licenses/CC-BY-4.0.txt) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
